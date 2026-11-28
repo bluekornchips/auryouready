@@ -2,7 +2,7 @@
 
 # Metadata
 pkgname=cursor-bin
-pkgver=3.31.15
+pkgver=3.32.10
 pkgrel=1
 pkgdesc="Cursor binary release"
 arch=('x86_64')
@@ -31,10 +31,10 @@ conflicts=('cursor')
 options=('!strip')
 
 # Sources
-_commit=3eb8c13390837371c7c2f2013dc57fdbc802c753
+_commit=0d3b96e46ce65af82ed74bc6f14883b33e1a0597
 source=("cursor_${pkgver}_amd64.deb::https://downloads.cursor.com/production/${_commit}/linux/x64/deb/amd64/deb/cursor_${pkgver}_amd64.deb")
 noextract=("cursor_${pkgver}_amd64.deb")
-sha256sums=('714fa5c3739740060e5b909f62290c69446aff2cecd4d07c732ba278b0a1bd9a')
+sha256sums=('61d621ffcbdb007efa43df8075d2ff70a77fb74af585dbc2bb8f8158f6ccee4e')
 
 # Build
 # empty
