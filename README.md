@@ -4,7 +4,7 @@ Local `PKGBUILD` workspace for binary repacks on Arch Linux.
 
 ## Packages
 
-- `cursor`: `cursor-bin`, Cursor IDE
+- `grok-build`: `grok-build-bin`, Grok Build
 - `signal`: `signal-desktop-bin`, Signal Desktop
 - `google-chrome`: `google-chrome-bin`, Google Chrome
 - `mullavad`: `mullvad-vpn-bin`, Mullvad VPN
@@ -26,15 +26,15 @@ make install
 Target one or more packages or run individual steps:
 
 ```bash
-make update PKG=cursor
-make install PKG=cursor
-make install FORCE=1 PKG=cursor
-make build PKG=cursor
-make pin PKG=cursor
+make update PKG=grok-build
+make install PKG=grok-build
+make install FORCE=1 PKG=grok-build
+make build PKG=grok-build
+make pin PKG=grok-build
 make checksum
 make clean
 make test
-./scripts/update.sh -p cursor -p signal
+./scripts/update.sh -p grok-build -p signal
 ```
 
 `FORCE=1` reinstalls a matching version. `pin` runs `updpkgsums`, and `checksum` runs `makepkg --verifysource`.

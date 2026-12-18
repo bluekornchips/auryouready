@@ -2,7 +2,7 @@
 
 # Metadata
 pkgname=google-chrome-bin
-pkgver=158.0.8127.88
+pkgver=159.0.8154.112
 pkgrel=1
 pkgdesc="The popular and trusted web browser by Google (official binary release repack)"
 arch=('x86_64')
@@ -45,7 +45,7 @@ conflicts=('google-chrome')
 # Sources
 source=("google-chrome-stable_${pkgver}_amd64.deb::https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_${pkgver}-1_amd64.deb")
 noextract=("google-chrome-stable_${pkgver}_amd64.deb")
-sha256sums=('a656b2db00a8cb7f13a1d754f6aad91f84014906452c6dfb7f3ead93035da03b')
+sha256sums=('41145cd1d7b45a1e6138cb5dd57af3ceadd500693c011638c9befc8be8cede84')
 
 # Build
 # empty

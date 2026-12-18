@@ -2,7 +2,7 @@
 
 # Metadata
 pkgname=signal-desktop-bin
-pkgver=8.36.0
+pkgver=8.39.2
 pkgrel=1
 pkgdesc="Signal Private Messenger (official binary release repack)"
 arch=('x86_64')
@@ -38,7 +38,7 @@ conflicts=('signal-desktop')
 # Sources
 source=("signal-desktop_${pkgver}_amd64.deb::https://updates.signal.org/desktop/apt/pool/s/signal-desktop/signal-desktop_${pkgver}_amd64.deb")
 noextract=("signal-desktop_${pkgver}_amd64.deb")
-sha256sums=('45381fe0d4872770fbc68e1fadecff1c77549ec91af6d17cee69b8b5859a4a14')
+sha256sums=('26a90231084f189ddde19e3c28df2ac5ef2929c703e3fd078924680b78dd8d15')
 
 # Build
 # empty

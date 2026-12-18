@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 #
-# Cursor stable upstream version lookup.
+# Grok Build stable upstream version lookup.
 #
 
-CURSOR_URL='https://www.cursor.com/api/download?platform=linux-x64&releaseTrack=stable'
+GROK_BUILD_URL='https://www.cursor.com/api/download?platform=linux-x64&releaseTrack=stable'
 
-# Fetch Cursor stable version and commit from the download API.
+# Fetch Grok Build stable version and commit from the download API.
 #
 # Outputs:
 # - "pkgver commit" on stdout
@@ -15,8 +15,8 @@ CURSOR_URL='https://www.cursor.com/api/download?platform=linux-x64&releaseTrack=
 # - 1 when the request or parse fails
 fetch_upstream() {
 	local body
-	body="$(curl -fsSL -A 'Mozilla/5.0' "${CURSOR_URL}")" || {
-		echo "fetch_upstream:: cursor download API request failed" >&2
+	body="$(curl -fsSL -A 'Mozilla/5.0' "${GROK_BUILD_URL}")" || {
+		echo "fetch_upstream:: grok-build download API request failed" >&2
 		return 1
 	}
 
@@ -27,7 +27,7 @@ fetch_upstream() {
 	commit="$(sed -n 's/.*"commitSha"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' <<<"${body}" | head -n1)"
 
 	[[ -n "${pkgver}" && -n "${commit}" ]] || {
-		echo "fetch_upstream:: could not parse cursor version or commitSha" >&2
+		echo "fetch_upstream:: could not parse grok-build version or commitSha" >&2
 		return 1
 	}
 
